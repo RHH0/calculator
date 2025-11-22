@@ -1,0 +1,23 @@
+.calculator{
+    width: 400px;    
+}
+
+#display{
+    height: 60px;
+    border: 2px black solid;
+    font-size: 48px;
+    text-align: end;
+    overflow-x: auto;
+    overflow-y: hidden;
+}
+
+.button-grid{
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+    gap: 3px;
+}
+
+button{
+    font-size: 48px;
+}
+
